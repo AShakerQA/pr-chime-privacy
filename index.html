@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PR Chime — Privacy Policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:44rem;margin:2rem auto;padding:0 1rem;line-height:1.55}</style>
+</head>
+<body>
+<h1>PR Chime — Privacy Policy</h1>
+<p><em>Last updated: 18 December 2026</em></p>
+
+<p>PR Chime is a Chrome extension that watches GitHub pull requests you
+authored and lets you know when something happens on them — a review, a
+comment, a check result, a merge — with a chime and a desktop
+notification. It is read-only, has no server component, and contains no
+analytics or telemetry.</p>
+
+<h2>What the extension accesses</h2>
+<ul>
+<li><strong>The GitHub API</strong> (<code>api.github.com</code>): the
+extension polls the GitHub API directly from your browser, using a
+fine-grained personal access token that you create and provide, to find
+your open authored pull requests and read their review, comment and
+check status. These calls go directly from your browser to GitHub.</li>
+<li><strong>Your access token</strong>: the token you enter is used only
+to make those GitHub API calls. The extension never sees your GitHub
+password.</li>
+</ul>
+
+<h2>What is stored, and where</h2>
+<ul>
+<li><strong>Your access token</strong> is stored for the browser session
+only (<code>chrome.storage.session</code>) and is cleared when the
+browser closes. If you choose the "remember" option in Settings, it is
+stored on your device instead (<code>chrome.storage.local</code>).</li>
+<li><strong>Settings, pull request snapshots and event history</strong>
+(the record of activity the extension has notified you about, kept for
+the retention period you set in Settings — 14 days by default) are
+stored locally on your device (<code>chrome.storage.local</code>).</li>
+<li>Nothing is sent to the developer or any third party. The only
+network destination the extension contacts is <code>api.github.com</code>.</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+<li><strong>alarms</strong> — to poll GitHub on the interval you choose.</li>
+<li><strong>storage</strong> — to store the items listed above, on your
+device only.</li>
+<li><strong>notifications</strong> — to show desktop notifications. An
+optional privacy setting hides pull request titles in notifications.</li>
+<li><strong>offscreen</strong> — to play the notification chime sound.</li>
+<li><strong>Host access to <code>api.github.com</code></strong> — the
+extension can contact no other host.</li>
+</ul>
+
+<h2>Sharing and sale of data</h2>
+<p>PR Chime does not sell or share user data. Data is used only to
+provide the extension's single purpose described above, in line with the
+Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+
+<h2>Removing data</h2>
+<p>Disconnecting in the extension removes your token, and the clear-data
+option in Settings removes stored settings, snapshots and history.
+Uninstalling the extension removes everything it stored. Because there
+is no server component, there is no server-side copy to delete.</p>
+
+<h2>Contact</h2>
+<p>abdulshaker639@gmail.com</p>
+</body>
+</html>
